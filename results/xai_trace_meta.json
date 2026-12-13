@@ -1,0 +1,25 @@
+{
+  "record": "0_0_101.mat",
+  "band": "alpha",
+  "hop": 4,
+  "anchor": "FL",
+  "pair": [
+    "FR",
+    "OL"
+  ],
+  "R_star": 0.3111111111111111,
+  "support": 172,
+  "Z": 1.2688011124024425,
+  "p_perm": 0.2171,
+  "p_holm": 0.8684,
+  "p_bh": 0.4342,
+  "routes": 21,
+  "comparisons": 172,
+  "draws": 9999,
+  "p_rule": "two-sided route-order permutation of the complete FL routes (order-1 conditional ensemble restricted to route order); p = (1 + #{|D_b| >= |D_obs|})/(B + 1); Holm and Benjamini-Hochberg within each band x anchor over cells with nonzero support",
+  "status_counts": {
+    "zero_support": 181,
+    "supported_zero_score": 4,
+    "supported_nonzero": 115
+  }
+}

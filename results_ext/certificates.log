@@ -1,0 +1,7 @@
+STEW 374
+MAT 596
+Artifact 911
+    dataset  relations  statistical   support  reversal  perturbation  counterfactual  all_within_segment  median_loo_keep  median_noise_keep  median_counterfactual_routes  replication  all_with_replication
+0      STEW        374     0.224599  0.852941       1.0      0.697861        0.818182            0.203209              1.0               0.95                           4.0          0.0                   0.0
+1       MAT        222     0.288288  0.918919       1.0      0.981982        0.824324            0.270270              1.0               1.00                           4.0          0.0                   0.0
+2  Artifact        315     0.406349  0.939683       1.0      0.828571        0.911111            0.368254              1.0               0.95                           5.0          NaN                   NaN

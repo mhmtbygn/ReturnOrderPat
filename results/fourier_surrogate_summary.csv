@@ -1,0 +1,7 @@
+subset,anchor_rule,n,rejected,fraction,all_pairs_rejected,adjacent_rejected,perm_order1_rejected,both_with_order1,only_surrogate_vs_order1,only_order1,neither_vs_order1,perm_order2_rejected,both_with_order2,only_surrogate_vs_order2,only_order2,neither_vs_order2
+all,own,2498,125,0.0500400320256205,74,51,310,65,60,245,2128,129,33,92,96,2277
+all,fixed,2498,151,0.06044835868694956,102,50,310,77,74,233,2114,129,35,116,94,2253
+clean,own,1249,61,0.0488390712570056,38,23,162,34,27,128,1060,61,13,48,48,1140
+clean,fixed,1249,67,0.053642914331465175,48,19,162,38,29,124,1058,61,14,53,47,1135
+artifact,own,1249,64,0.051240992794235385,36,28,148,31,33,117,1068,68,20,44,48,1137
+artifact,fixed,1249,84,0.06725380304243395,54,31,148,39,45,109,1056,68,21,63,47,1118

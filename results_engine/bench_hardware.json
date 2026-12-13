@@ -1,0 +1,12 @@
+{
+ "platform": "Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "cpu": [
+  "CPU(s):                                  2",
+  "Model name:                              Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "Thread(s) per core:                      1"
+ ],
+ "max_rss_kb": 76756,
+ "octave": "GNU Octave, version 8.4.0"
+}

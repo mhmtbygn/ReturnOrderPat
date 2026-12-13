@@ -1,0 +1,9 @@
+check,value,passed
+"DET identity vs direct line count (400 words, l=2,3,4)",0.0,True
+DET(l=2) spread over order-2 block permutations (100 words x 20),0.0,True
+DET(l=2) spread over order-1 block permutations (expected > 0: l > r),0.051763183435781235,True
+"Projection moments Var(L), Cov(D,L), Var(D-L), Var(D) (30 kernels, m=4..7, all orders)",4.1685312652334685e-16,True
+One inserted route moves D/H by at most 2/(n_i+1) (2000 words); max ratio to bound,1.0000000000000002,True
+SA score bounded by 1 (100 words x 3 lambda x 2 weights),1.0,True
+SA score antisymmetric,1.0,True
+SA score odd under raw time reversal,1.0,True

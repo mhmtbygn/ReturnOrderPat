@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript."
+title: "ReturnOrderPat: Exact permutation statistics, stochastic area limits and excursion organization in symbolic dynamics"
+type: software
+authors:
+  - family-names: Tuncer
+    given-names: Türker
+  - family-names: Baygın
+    given-names: Mehmet
+  - family-names: Doğan
+    given-names: Şengül
+version: "1.0.0"
+preferred-citation:
+  type: manuscript
+  title: "ReturnOrderPat: Exact permutation statistics, stochastic area limits and excursion organization in symbolic dynamics"
+  authors:
+    - family-names: Tuncer
+      given-names: Türker
+    - family-names: Baygın
+      given-names: Mehmet
+    - family-names: Doğan
+      given-names: Şengül

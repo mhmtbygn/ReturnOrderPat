@@ -1,0 +1,5 @@
+role,reference,compared,delta_f1,lower,upper
+primary,Power + covariance + return,Power + covariance + return Z,-0.009388836233733044,-0.02045687749101066,0.00414436707353627
+secondary,Returns,Return Z,0.0,0.0,0.0
+original,Power + covariance,Power + covariance + return,-0.08841861414210034,-0.13882987801454738,-0.040046010342658665
+context,Power + covariance,Power + covariance + return Z,-0.09780745037583338,-0.14873867161285606,-0.04962701910540441

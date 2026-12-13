@@ -1,0 +1,3 @@
+Cross-lag comparisons: 455; maximum absolute error: 1.7763568394e-15
+Edge-set probability checks: 5396
+Normalized deletion vs brute force: 246

@@ -1,0 +1,13 @@
+warning: function /home/claude/engine/pkg/ext/baselines/compat/movmean.m shadows a core library function
+warning: called from
+    extract_sub at line 3 column 18
+
+MAT 50/425
+MAT 100/425
+MAT 150/425
+MAT 200/425
+MAT 250/425
+MAT 300/425
+MAT 350/425
+MAT 400/425
+MAT 425/425

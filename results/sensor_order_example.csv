@@ -1,0 +1,11 @@
+file,band,anchor,first,second,score,support
+0_0_101.mat,alpha,FL,FR,TL,0.0,16.0
+0_0_101.mat,alpha,FL,FR,TR,-0.65,26.0
+0_0_101.mat,alpha,FL,FR,OL,0.3111111111111111,172.0
+0_0_101.mat,alpha,FL,FR,OR,0.0,0.0
+0_0_101.mat,alpha,FL,TL,TR,-0.25,4.0
+0_0_101.mat,alpha,FL,TL,OL,0.1111111111111111,18.0
+0_0_101.mat,alpha,FL,TL,OR,0.0,0.0
+0_0_101.mat,alpha,FL,TR,OL,0.6888888888888889,28.0
+0_0_101.mat,alpha,FL,TR,OR,0.0,0.0
+0_0_101.mat,alpha,FL,OL,OR,0.0,0.0

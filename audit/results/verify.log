@@ -1,0 +1,45 @@
+test_brain_collective_port (test_returnorder.ReturnOrderTests.test_brain_collective_port) ... ok
+test_certificates_at_arbitrary_motif_order (test_returnorder.ReturnOrderTests.test_certificates_at_arbitrary_motif_order) ... ok
+test_degenerate_path (test_returnorder.ReturnOrderTests.test_degenerate_path) ... ok
+test_exact_orbit_and_null_moment (test_returnorder.ReturnOrderTests.test_exact_orbit_and_null_moment) ... ok
+test_reversal_and_relabelling (test_returnorder.ReturnOrderTests.test_reversal_and_relabelling) ... ok
+test_short_words_against_pair_enumeration (test_returnorder.ReturnOrderTests.test_short_words_against_pair_enumeration) ... ok
+test_surrogates_keep_counts_and_boundaries (test_returnorder.ReturnOrderTests.test_surrogates_keep_counts_and_boundaries) ... ok
+test_chi2_with_one_draw (test_extended.ExtendedTests.test_chi2_with_one_draw) ... ok
+test_euler_shuffle_uniform_and_valid (test_extended.ExtendedTests.test_euler_shuffle_uniform_and_valid) ... ok
+test_same_permutation_stream_as_rop_test (test_extended.ExtendedTests.test_same_permutation_stream_as_rop_test) ... ok
+test_eeg_subset (test_moments.EEGNullMeanSubset.test_eeg_subset) ... skipped '--eeg-results not given'
+test_extension_consistency (test_moments.MomentTests.test_extension_consistency) ... ok
+test_identical_marks_and_distinct_orders (test_moments.MomentTests.test_identical_marks_and_distinct_orders) ... ok
+test_identity_random_kernels_exhaustive (test_moments.MomentTests.test_identity_random_kernels_exhaustive) ... ok
+test_low_support_and_single_mark (test_moments.MomentTests.test_low_support_and_single_mark) ... ok
+test_mark_kernels_exhaustive (test_moments.MomentTests.test_mark_kernels_exhaustive) ... ok
+test_pair_case_expectations (test_moments.MomentTests.test_pair_case_expectations) ... ok
+test_proposition2_construction (test_moments.MomentTests.test_proposition2_construction) ... ok
+test_raw_word_block_enumeration (test_moments.MomentTests.test_raw_word_block_enumeration) ... ok
+test_reversal_law (test_moments.MomentTests.test_reversal_law) ... ok
+test_routes_in_blocks (test_moments.MomentTests.test_routes_in_blocks) ... ok
+test_tall_mean_against_compiled_mc (test_moments.MomentTests.test_tall_mean_against_compiled_mc) ... ok
+test_zero_support_and_zero_variance (test_moments.MomentTests.test_zero_support_and_zero_variance) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 21.763s
+
+OK (skipped=1)
+394 exact/identity checks passed (fixed seed 173). No claim of new large-sample validation.
+
+ case  routes  initial_R constraint  min_deletions  witness   final_R  H_plus  H_minus
+    1      25   1.000000       none            3.0 23;24;25  0.000000     0.0      0.0
+    1      25   1.000000      total            NaN                NaN     NaN      NaN
+    1      25   1.000000       both            NaN                NaN     NaN      NaN
+    2      21   0.311111       none            3.0 18;19;20 -0.011905    70.0     48.0
+    2      21   0.311111      total            3.0 18;19;20 -0.011905    70.0     48.0
+    2      21   0.311111       both            3.0 18;19;20 -0.011905    70.0     48.0
+    3      15  -0.166667       none            1.0        1  0.000000    14.0     18.0
+    3      15  -0.166667      total            1.0        1  0.000000    14.0     18.0
+    3      15  -0.166667       both            1.0        1  0.000000    14.0     18.0
+    7      25  -1.000000       none            3.0    1;2;3  0.000000     0.0      0.0
+    7      25  -1.000000      total            NaN                NaN     NaN      NaN
+    7      25  -1.000000       both            NaN                NaN     NaN      NaN
+Cross-lag: 455 comparisons, max error 1.78e-15; edge sets: 5396; deletion vs brute-force: 246
+959 numbers

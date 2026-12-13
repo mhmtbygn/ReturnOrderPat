@@ -1,0 +1,12 @@
+{
+  "surrogates": 99,
+  "seed_scheme": "numpy default_rng([7612426, segment_index])",
+  "band": "alpha",
+  "hop": 4,
+  "assumptions": "Null model: each 5-s segment is treated as one circular realization of a stationary, linear, Gaussian 14-channel process with cross-spectral matrix fixed at the observed cross-periodogram. Applying one random phase per frequency to all channels keeps every channel's periodogram and every cross-periodogram (therefore the circular auto- and cross-correlation functions) and randomizes everything else, including nonlinear and non-stationary structure and the alignment of the segment ends. DC and Nyquist bins are kept real and unchanged. The test therefore asks whether the observed return order is unusual among signals with the same second-order (linear) structure; rejection can arise from any departure from that null (non-Gaussianity, non-stationarity, edge discontinuity under circular wrapping), not only from ordered returns. It is reported separately from the complete-route permutation test, which conditions on the observed symbol word and its transition (order 1) or trigram (order 2) counts.",
+  "max_abs_err_power": 0.00390625,
+  "max_rel_err_power": 5.8208064715042125e-05,
+  "max_abs_err_cross": 0.00390625,
+  "max_rel_err_cross": 5.086291274544489e-16,
+  "note_rel_err_power": "relative to each bin's own power, bins with zero power use a tiny floor"
+}

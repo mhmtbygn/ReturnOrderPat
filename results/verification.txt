@@ -1,0 +1,14 @@
+test_brain_collective_port (__main__.ReturnOrderTests.test_brain_collective_port) ... ok
+test_certificates_at_arbitrary_motif_order (__main__.ReturnOrderTests.test_certificates_at_arbitrary_motif_order) ... ok
+test_degenerate_path (__main__.ReturnOrderTests.test_degenerate_path) ... ok
+test_exact_orbit_and_null_moment (__main__.ReturnOrderTests.test_exact_orbit_and_null_moment) ... ok
+test_reversal_and_relabelling (__main__.ReturnOrderTests.test_reversal_and_relabelling) ... ok
+test_short_words_against_pair_enumeration (__main__.ReturnOrderTests.test_short_words_against_pair_enumeration) ... ok
+test_surrogates_keep_counts_and_boundaries (__main__.ReturnOrderTests.test_surrogates_keep_counts_and_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.750s
+
+OK
+Verified exact symbolic time reversal for all supplied EEG segments.
+Reproduced all 13 numerical and audit exports byte for byte in an independent CPU run.

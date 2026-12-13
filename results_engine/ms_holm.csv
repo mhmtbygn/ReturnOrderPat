@@ -1,0 +1,6 @@
+rule,rejected,rate
+"Holm over h=2,4,8 (any rejection)",499,0.19975980784627703
+single scale h=2,820,0.32826261008807045
+single scale h=4,315,0.12610088070456366
+single scale h=8,106,0.04243394715772618
+all three scales reject at 0.05,24,0.009607686148919135

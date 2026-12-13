@@ -1,0 +1,15 @@
+{
+  "pad_samples": 128,
+  "pad_mode": "numpy.pad reflect (whole-sample symmetric)",
+  "padded_length": 896,
+  "frequency_resolution_hz": 0.14285714285714285,
+  "seed": 7612326,
+  "draws": 199,
+  "reversal_checks_per_encoder": 7494,
+  "reversal_failures_circular": 0,
+  "reversal_failures_reflect": 0,
+  "failures": {
+    "circular": [],
+    "reflect": []
+  }
+}

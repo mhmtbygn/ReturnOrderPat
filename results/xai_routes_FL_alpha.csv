@@ -1,0 +1,63 @@
+category,route,departure,arrival,indices_refer_to,start_symbol,end_symbol,length,start_sample,end_sample,departure_region,arrival_region,symbols
+incomplete_prefix,-1,-1,-1,piece symbols,0,3,4,0,15,,,OR OR OR OR
+complete_nonempty,0,1,3,piece symbols,5,11,7,20,47,FR,TR,FR FR TL TR FR FR TR
+complete_empty,-1,-1,-1,bounding anchor visits,12,13,0,48,55,,,
+complete_nonempty,1,4,4,piece symbols,14,14,1,56,59,OL,OL,OL
+complete_nonempty,2,4,4,piece symbols,16,16,1,64,67,OL,OL,OL
+complete_empty,-1,-1,-1,bounding anchor visits,17,18,0,68,75,,,
+complete_empty,-1,-1,-1,bounding anchor visits,18,19,0,72,79,,,
+complete_empty,-1,-1,-1,bounding anchor visits,19,20,0,76,83,,,
+complete_empty,-1,-1,-1,bounding anchor visits,20,21,0,80,87,,,
+complete_empty,-1,-1,-1,bounding anchor visits,21,22,0,84,91,,,
+complete_nonempty,3,3,1,piece symbols,23,27,5,92,111,TR,FR,TR TR FR FR FR
+complete_nonempty,4,1,2,piece symbols,29,32,4,116,131,FR,TL,FR FR TL TL
+complete_nonempty,5,1,1,piece symbols,34,34,1,136,139,FR,FR,FR
+complete_empty,-1,-1,-1,bounding anchor visits,35,36,0,140,147,,,
+complete_nonempty,6,1,1,piece symbols,37,38,2,148,155,FR,FR,FR FR
+complete_nonempty,7,1,1,piece symbols,40,40,1,160,163,FR,FR,FR
+complete_empty,-1,-1,-1,bounding anchor visits,41,42,0,164,171,,,
+complete_nonempty,8,1,3,piece symbols,43,58,16,172,235,FR,TR,FR FR FR FR FR FR FR FR FR FR FR FR OL TR OL TR
+complete_nonempty,9,4,4,piece symbols,60,60,1,240,243,OL,OL,OL
+complete_empty,-1,-1,-1,bounding anchor visits,61,62,0,244,251,,,
+complete_nonempty,10,4,4,piece symbols,63,63,1,252,255,OL,OL,OL
+complete_nonempty,11,4,4,piece symbols,65,65,1,260,263,OL,OL,OL
+complete_nonempty,12,1,1,piece symbols,67,67,1,268,271,FR,FR,FR
+complete_nonempty,13,1,1,piece symbols,69,69,1,276,279,FR,FR,FR
+complete_nonempty,14,1,1,piece symbols,71,78,8,284,315,FR,FR,FR FR FR FR FR FR FR FR
+complete_empty,-1,-1,-1,bounding anchor visits,79,80,0,316,323,,,
+complete_empty,-1,-1,-1,bounding anchor visits,80,81,0,320,327,,,
+complete_nonempty,15,1,2,piece symbols,82,89,8,328,359,FR,TL,FR FR TL TL TL TL TL TL
+complete_empty,-1,-1,-1,bounding anchor visits,90,91,0,360,367,,,
+complete_empty,-1,-1,-1,bounding anchor visits,91,92,0,364,371,,,
+complete_empty,-1,-1,-1,bounding anchor visits,92,93,0,368,375,,,
+complete_empty,-1,-1,-1,bounding anchor visits,93,94,0,372,379,,,
+complete_empty,-1,-1,-1,bounding anchor visits,94,95,0,376,383,,,
+complete_empty,-1,-1,-1,bounding anchor visits,95,96,0,380,387,,,
+complete_empty,-1,-1,-1,bounding anchor visits,96,97,0,384,391,,,
+complete_empty,-1,-1,-1,bounding anchor visits,97,98,0,388,395,,,
+complete_empty,-1,-1,-1,bounding anchor visits,98,99,0,392,399,,,
+complete_nonempty,16,4,1,piece symbols,100,124,25,400,499,OL,FR,OL FR FR TR FR FR OL OL OL OL FR FR FR OL OL OL OL OL OL OL OL OL OL OL FR
+complete_empty,-1,-1,-1,bounding anchor visits,125,126,0,500,507,,,
+complete_empty,-1,-1,-1,bounding anchor visits,126,127,0,504,511,,,
+complete_empty,-1,-1,-1,bounding anchor visits,127,128,0,508,515,,,
+complete_empty,-1,-1,-1,bounding anchor visits,128,129,0,512,519,,,
+complete_empty,-1,-1,-1,bounding anchor visits,129,130,0,516,523,,,
+complete_empty,-1,-1,-1,bounding anchor visits,130,131,0,520,527,,,
+complete_empty,-1,-1,-1,bounding anchor visits,131,132,0,524,531,,,
+complete_empty,-1,-1,-1,bounding anchor visits,132,133,0,528,535,,,
+complete_nonempty,17,4,4,piece symbols,134,134,1,536,539,OL,OL,OL
+complete_nonempty,18,4,4,piece symbols,136,139,4,544,559,OL,OL,OL OL OL OL
+complete_nonempty,19,4,4,piece symbols,141,141,1,564,567,OL,OL,OL
+complete_empty,-1,-1,-1,bounding anchor visits,142,143,0,568,575,,,
+complete_empty,-1,-1,-1,bounding anchor visits,143,144,0,572,579,,,
+complete_empty,-1,-1,-1,bounding anchor visits,144,145,0,576,583,,,
+complete_empty,-1,-1,-1,bounding anchor visits,145,146,0,580,587,,,
+complete_empty,-1,-1,-1,bounding anchor visits,146,147,0,584,591,,,
+complete_empty,-1,-1,-1,bounding anchor visits,147,148,0,588,595,,,
+complete_empty,-1,-1,-1,bounding anchor visits,148,149,0,592,599,,,
+complete_empty,-1,-1,-1,bounding anchor visits,149,150,0,596,603,,,
+complete_empty,-1,-1,-1,bounding anchor visits,150,151,0,600,607,,,
+complete_empty,-1,-1,-1,bounding anchor visits,151,152,0,604,611,,,
+complete_empty,-1,-1,-1,bounding anchor visits,152,153,0,608,615,,,
+complete_nonempty,20,4,4,piece symbols,154,155,2,616,623,OL,OL,OL OL
+incomplete_suffix,-1,-1,-1,piece symbols,157,159,3,628,639,,,OR OR OR

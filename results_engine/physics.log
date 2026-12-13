@@ -1,0 +1,5 @@
+asep 31.343587636947632
+/home/claude/r3/pkg/r3/physics_sims.py:63: RuntimeWarning: Mean of empty slice
+  row["mean_" + e] = float(np.nanmean(v))
+ising 125.25169706344604
+brownian 225.2398362159729

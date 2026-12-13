@@ -1,0 +1,12 @@
+{
+  "spec_sha256": "cc388eaf32c758f70d320cfc7d7b1318513328568cc6da6a8814c2db9c6e2f30",
+  "zero_support_fraction_mean_artifact": 0.4509447558046437,
+  "zero_support_fraction_median_artifact": 0.43333333333333335,
+  "return_z_undefined_set_to_zero_fraction": 0.4973819055244195,
+  "returns_exact_zero_fraction": 0.49924472911662665,
+  "adjacent_exact_zero_fraction": 0.676778756338404,
+  "headline_reproduced": {
+    "Power + covariance": true,
+    "Power + covariance + return": true
+  }
+}

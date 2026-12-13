@@ -1,0 +1,7 @@
+dataset,hop,test,effect,p,participants
+MAT,2,"label permutation, high - low",-0.046683293066271725,0.16779161041947901,36
+MAT,4,"label permutation, high - low",-0.0009313381653806851,0.9563021848907555,36
+MAT,8,"label permutation, high - low",0.006373626373626377,0.5003749812509375,36
+STEW,2,"paired sign-flip, high - low",-0.029842342342342343,0.0935953202339883,48
+STEW,4,"paired sign-flip, high - low",-0.0033783783783783786,0.8092595370231488,48
+STEW,8,"paired sign-flip, high - low",0.0,1.0,48

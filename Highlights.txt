@@ -1,0 +1,4 @@
+- Return-order observables change sign under reversal of a symbolic path.
+- Paths with identical finite motif counts can have opposite return order.
+- Permuting complete context blocks preserves transitions or trigrams.
+- EEG return-order rejection rates vary with the symbolization timescale.

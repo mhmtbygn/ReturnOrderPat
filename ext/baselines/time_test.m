@@ -1,0 +1,10 @@
+pkg load signal; addpath('compat'); addpath('code');
+S = load('../../.cache_r4/win_STEW_5s.mat'); x = squeeze(S.X(1,:,:));
+tic; a = biomarkerpat(x); t1=toc; tic; c = CodonPat(x,128); t2=toc;
+S = load('../../.cache_r4/win_STEW_15s.mat'); y = squeeze(S.X(1,:,:));
+tic; b = BioTWavePat(y); t3=toc;
+M = load('../../.cache_r4/win_MAT_5s.mat'); z = squeeze(M.X(1,:,:));
+tic; d = biomarkerpat(z); t4=toc; tic; e = CodonPat(z,128); t5=toc;
+M = load('../../.cache_r4/win_MAT_15s.mat'); w = squeeze(M.X(1,:,:)); tic; f = BioTWavePat(w); t6=toc;
+printf('biomarkerpat %d %.2fs | CodonPat %d %.2fs | BioTWavePat %d %.2fs | MAT: %d %.2f, %d %.2f, %d %.2f\n', numel(a),t1,numel(c),t2,numel(b),t3,numel(d),t4,numel(e),t5,numel(f),t6);
+printf('finite %d %d %d %d %d %d\n', all(isfinite(a)),all(isfinite(c)),all(isfinite(b)),all(isfinite(d)),all(isfinite(e)),all(isfinite(f)));

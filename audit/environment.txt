@@ -1,0 +1,11 @@
+# Environment A
+joblib==1.5.3
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+scipy==1.17.0
+threadpoolctl==3.6.0
+# Environment B (Python 3.13.18): numpy==2.5.3 pandas==3.0.5 scikit-learn==1.9.1 scipy==1.18.1 joblib==1.6.0 threadpoolctl==3.7.0
+# Every audit output agreed between A and B within 1e-13, except nested kNN with library-dependent tie order.
+# nested.py orders neighbours on distances rounded to 1e-9 with ties broken by training index;
+# two executions in B were byte-identical, and its observed rows equal the kNN estimates of Table S29 in MAT.

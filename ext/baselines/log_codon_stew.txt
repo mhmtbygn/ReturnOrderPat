@@ -1,0 +1,23 @@
+warning: function /home/claude/engine/pkg/ext/baselines/compat/movmean.m shadows a core library function
+warning: called from
+    extract_sub at line 3 column 18
+
+STEW 50/928
+STEW 100/928
+STEW 150/928
+STEW 200/928
+STEW 250/928
+STEW 300/928
+STEW 350/928
+STEW 400/928
+STEW 450/928
+STEW 500/928
+STEW 550/928
+STEW 600/928
+STEW 650/928
+STEW 700/928
+STEW 750/928
+STEW 800/928
+STEW 850/928
+STEW 900/928
+STEW 928/928

@@ -1,0 +1,73 @@
+asep 6 0.5
+asep 6 0.65
+asep 6 0.8
+asep 6 0.95
+asep 12 0.5
+asep 12 0.65
+asep 12 0.8
+asep 12 0.95
+asep 24 0.5
+asep 24 0.65
+asep 24 0.8
+asep 24 0.95
+asep 48 0.5
+asep 48 0.65
+asep 48 0.8
+asep 48 0.95
+ising 8 2.0 1
+ising 8 2.0 4
+ising 8 2.27 1
+ising 8 2.27 4
+ising 8 2.35 1
+ising 8 2.35 4
+ising 8 2.5 1
+ising 8 2.5 4
+ising 8 2.6 1
+ising 8 2.6 4
+ising 8 3.0 1
+ising 8 3.0 4
+ising 8 3.2 1
+ising 8 3.2 4
+ising 16 2.0 1
+ising 16 2.0 4
+ising 16 2.27 1
+ising 16 2.27 4
+ising 16 2.35 1
+ising 16 2.35 4
+ising 16 2.5 1
+ising 16 2.5 4
+ising 16 2.6 1
+ising 16 2.6 4
+ising 16 3.0 1
+ising 16 3.0 4
+ising 16 3.2 1
+ising 16 3.2 4
+ising 24 2.0 1
+ising 24 2.0 4
+ising 24 2.27 1
+ising 24 2.27 4
+ising 24 2.35 1
+ising 24 2.35 4
+ising 24 2.5 1
+ising 24 2.5 4
+ising 24 2.6 1
+ising 24 2.6 4
+ising 24 3.0 1
+ising 24 3.0 4
+ising 24 3.2 1
+ising 24 3.2 4
+ising 32 2.0 1
+ising 32 2.0 4
+ising 32 2.27 1
+ising 32 2.27 4
+ising 32 2.35 1
+ising 32 2.35 4
+ising 32 2.5 1
+ising 32 2.5 4
+ising 32 2.6 1
+ising 32 2.6 4
+ising 32 3.0 1
+ising 32 3.0 4
+ising 32 3.2 1
+ising 32 3.2 4
+QDONE

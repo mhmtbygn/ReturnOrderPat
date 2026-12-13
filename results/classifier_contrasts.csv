@@ -1,0 +1,3 @@
+reference,added,delta_f1,lower,upper
+Local + support,Local + support + return,-0.03310385622849307,-0.06539753218576345,-0.015955347271988336
+Power + covariance,Power + covariance + return,-0.08841861414210034,-0.13882987801454738,-0.040046010342658665

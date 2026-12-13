@@ -1,0 +1,37 @@
+comparison,file,rows,columns,identical,max_abs_difference
+run 1 vs run 2,baselines_eeg.csv,2498,33,yes,0.0
+run 1 vs run 2,baselines_synthetic.csv,1800,30,yes,0.0
+run 1 vs run 2,bc_stream_tests.csv,9992,11,yes,0.0
+"run 1 vs run 2, unrounded feature ranking",class_confusion.json,82,1,no,1.0
+"run 1 vs run 2, unrounded feature ranking",class_contrasts.csv,82,5,no,8.665945028196731e-05
+"run 1 vs run 2, unrounded feature ranking",class_results.csv,82,15,no,0.0001082909210932
+run 1 vs run 2,features_r3.npz,34972,14,yes,0.0
+run 1 vs run 2,ms_categories.csv,5,6,yes,0.0
+run 1 vs run 2,ms_cells.npz,156,5,yes,0.0
+run 1 vs run 2,ms_condition_summary.csv,24,19,yes,0.0
+run 1 vs run 2,ms_holm.csv,5,3,yes,0.0
+run 1 vs run 2,ms_pairwise.csv,276,9,yes,0.0
+run 1 vs run 2,ms_tests.csv,59952,18,yes,0.0
+run 1 vs run 2,multimark_summary.csv,120,36,yes,0.0
+run 1 vs run 2,multimark_trials.csv,48000,18,yes,0.0
+run 1 vs run 2,physics_asep_summary.csv,6,29,yes,0.0
+run 1 vs run 2,physics_asep_trials.csv,2400,15,yes,0.0
+run 1 vs run 2,physics_brownian_summary.csv,5,34,yes,0.0
+run 1 vs run 2,physics_brownian_trials.csv,1000,16,yes,0.0
+run 1 vs run 2,physics_ising_summary.csv,5,35,yes,0.0
+run 1 vs run 2,physics_ising_trials.csv,1000,18,yes,0.0
+run 1 vs run 2,theoryB_rank.csv,400,9,yes,0.0
+run 1 vs run 2,theoryC_asymptotics.csv,12,9,yes,0.0
+run 1 vs run 2,theoryC_chisq.csv,4,7,yes,0.0
+run 1 vs run 2,theoryD_bounds.csv,27,8,yes,0.0
+run 1 vs run 2,theoryE_separation.csv,72,7,yes,0.0
+run 1 vs run 2,theoryF_mde.csv,36,7,yes,0.0
+run 1 vs run 2,theory_enumeration.csv,72,9,yes,0.0
+run 1 vs run 2,theory_orderr.csv,720,13,yes,0.0
+run 1 vs run 2,xai_example_routes.csv,132,9,yes,0.0
+run 1 vs run 2,xai_examples.csv,8,33,yes,0.0
+run 1 vs run 2,xai_examples.json,8,1,yes,0.0
+"run 1 vs run 2, rounded ranking with index ties",class_results.csv,82,15,yes,0.0
+"run 1 vs run 2, rounded ranking with index ties",class_contrasts.csv,82,5,yes,0.0
+"run 1 vs run 2, rounded ranking with index ties",class_confusion.json,82,1,yes,0.0
+permuted-row vs row-symmetric adaptive scale (all columns except p_adapt),multimark_trials.csv,48000,17,yes,0.0

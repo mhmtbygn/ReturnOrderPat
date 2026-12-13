@@ -1,0 +1,10 @@
+Theorem B: rank(cov) == rank(kernel) in 400 of 400 ; sets with a supported zero-variance pair: 0
+Theorem C pair_nondegenerate 30 proj share 0.968 KS 0.013 kurt -0.09
+Theorem C cyclic_degenerate 30 proj share 0.000 KS 0.052 kurt 0.85
+Theorem C cyclic_unbalanced 30 proj share 0.756 KS 0.032 kurt 0.50
+Theorem C pair_nondegenerate 900 proj share 0.999 KS 0.007 kurt -0.03
+Theorem C cyclic_degenerate 900 proj share 0.000 KS 0.026 kurt 1.10
+Theorem C cyclic_unbalanced 900 proj share 0.989 KS 0.005 kurt 0.00
+Theorem D: max ratio empirical/Cantelli 0.246 (must be <= 1)
+Theorem E: histograms equal in 72 of 72 ; cases with >1 distinct order vector: 69
+Theorem F rows 36

@@ -1,0 +1,9 @@
+item,value,seconds
+permutations,99,0.0030579430003854213
+permutations,199,0.005959221000011894
+permutations,999,0.034012724999683996
+permutations,9999,0.2925453689999813
+joint_dimension_pairs,1,6.258000212255865e-06
+joint_dimension_pairs,5,8.25100005386048e-06
+joint_dimension_pairs,10,1.671900008659577e-05
+joint_dimension_pairs,20,5.6026000038400525e-05

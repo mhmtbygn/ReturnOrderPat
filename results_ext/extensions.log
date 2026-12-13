@@ -1,0 +1,37 @@
+null
+current_0.2
+current_0.4
+persistence
+trend
+rare
+corrupted
+regime_reversal
+departure_only
+arrival_only
+lag2
+singular
+           scenario  rej_paired_all  rej_paired_adj  rej_dual_all  rej_dual_adj  rej_lag2  rej_lag4  rej_lag_set  rej_local  rej_omnibus
+0              null           0.040           0.055         0.045         0.050     0.070     0.030        0.045      0.030        0.045
+1       current_0.2           0.125           0.495         0.075         0.550     0.265     0.065        0.495      0.385        0.585
+2       current_0.4           0.065           0.990         0.070         1.000     0.820     0.055        0.995      0.980        1.000
+3       persistence           0.325           0.010         0.320         0.005     0.050     0.100        0.055      0.000        0.145
+4             trend           0.720           0.055         0.790         0.055     0.060     0.055        0.050      0.055        0.365
+5              rare           0.055           0.885         0.040         0.980     0.455     0.055        0.845      0.745        0.920
+6         corrupted           0.050           0.510         0.045         0.565     0.125     0.045        0.370      0.390        0.505
+7   regime_reversal           0.090           0.020         0.070         0.020     0.045     0.065        0.030      0.970        0.765
+8    departure_only           0.020           0.955         0.030         1.000     0.660     0.045        0.945      0.915        0.995
+9      arrival_only           0.075           0.960         0.045         1.000     0.665     0.085        0.955      0.910        0.995
+10             lag2           0.060           0.025         0.020         0.035     0.980     0.815        0.985      0.035        0.920
+11         singular           0.000           0.000         1.000         0.000     0.000     0.000        0.000      0.000        1.000
+STEW
+MAT
+dataset         MAT   STEW
+p_paired_all  0.176  0.154
+p_paired_adj  0.044  0.038
+p_dual_all    0.143  0.117
+p_dual_adj    0.038  0.032
+p_lag2        0.089  0.071
+p_lag4        0.094  0.085
+p_lag_set     0.105  0.077
+p_local       0.044  0.040
+p_omnibus     0.092  0.069

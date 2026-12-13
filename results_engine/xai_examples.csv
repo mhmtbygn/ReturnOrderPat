@@ -1,0 +1,9 @@
+type,D_minus,D_plus,anchor,arr_neg,arr_pos,band,category,dep_neg,dep_pos,expectation,file,first,label,max_abs_circulation,mean_circulation,p_bh,p_holm,p_perm,persistence,persistence_null,preprocessing_sign_consistency,preprocessing_support,reliability,routes,scale_sign_consistency,scale_support,score,second,support,tested_pairs,variance,z
+significant and stable,36.0,36.0,FR,0,36,alpha,stable directional,0,36,0.0,0_0_1022.mat,FL,0,,,0.005,0.005,0.0005,,,1.0,6,0.8181818181818182,25,1.0,4,1.0,TR,72.0,10,752.6666666666666,2.624406803783458
+insignificant,16.0,40.0,FL,28,44,alpha,insignificant,30,70,0.0,0_0_101.mat,FR,0,,,0.43,0.86,0.215,,,0.6666666865348816,6,0.9148936170212766,21,1.0,4,0.3111111111111111,OL,172.0,6,1948.0,1.2688011124024425
+preprocessing-sensitive,-9.0,0.0,FR,18,9,alpha,preprocessing-sensitive,7,7,0.0,0_0_101.mat,FL,0,,,0.8046,1.0,0.6542,,,0.1666666716337204,6,0.7192982456140351,15,1.0,4,-0.16666666666666666,TR,41.0,6,285.0,-0.533113989983183
+unsupported,0.0,0.0,FL,0,0,alpha,unsupported,0,0,0.0,0_0_101.mat,FR,0,,,nan,nan,1.0,,,0.3333333432674408,3,0.0,21,1.0,1,0.0,OR,0.0,6,0.0,nan
+supported zero-valued,0.0,0.0,FL,8,8,alpha,preprocessing-sensitive,0,0,0.0,0_0_101.mat,FR,0,,,1.0,1.0,1.0,,,0.1666666716337204,6,0.5,21,0.5,4,0.0,TL,16.0,6,58.666666666666664,0.0
+supported zero-variance,0.0,0.0,OL,1,1,alpha,preprocessing-sensitive,1,1,0.0,0_0_1045.mat,FL,0,,,nan,nan,1.0,,,0.3333333432674408,6,0.2,4,0.0,3,0.0,TR,4.0,2,0.0,nan
+raw time reversal of the first example,-36.0,-36.0,FR,36,0,alpha,stable directional,36,0,0.0,0_0_1022.mat (reversed),FL,0,,,0.009,0.009,0.0009,,,1.0,6,0.8181818181818182,25,1.0,4,-1.0,TR,72.0,10,752.6666666666666,-2.624406803783458
+reversible persistence without circulation,,,FL,,,alpha,,,,,0_0_1013.mat,,0,0.08823529411764705,0.011764705882352938,,,0.01,0.7058823529411765,0.33986928104575165,,,,18,,,,,,,,

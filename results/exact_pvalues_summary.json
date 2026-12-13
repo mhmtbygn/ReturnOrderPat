@@ -1,0 +1,13 @@
+{
+  "words": 20,
+  "tests": 37,
+  "seed": 7612226,
+  "repeats": 200,
+  "max_abs_z_single_runs": 3.089481899132738,
+  "mean_z_single_runs": -0.15813636418557708,
+  "frac_abs_z_gt_2": 0.030612244897959183,
+  "max_abs_diff_B9999": 0.00983333333333336,
+  "max_abs_diff_B199": 0.08833333333333335,
+  "max_blocks": 9,
+  "tests_with_repeated_blocks": 23
+}

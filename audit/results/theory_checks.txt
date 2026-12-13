@@ -1,0 +1,1 @@
+394 exact/identity checks passed (fixed seed 173). No claim of new large-sample validation.

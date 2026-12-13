@@ -1,0 +1,16 @@
+{
+  "record": "0_0_101.mat",
+  "histogram_reproduced_exactly": true,
+  "seed": 7612626,
+  "draws": 199,
+  "available_original_extractors": [
+    "brain_collective_pat.m (ported: returnorder.brain_collective)",
+    "ana_2.m (pyramid_pat/NCA/kNN driver; pyramid_pat itself absent)"
+  ],
+  "not_available": [
+    "BioTWavePat",
+    "DRLobish",
+    "CodonPat",
+    "MotifMiner"
+  ]
+}
